@@ -1,0 +1,10 @@
+<?php
+session_start();
+if ($_SESSION['role'] != 'student') {
+    header("Location: login.php");
+}
+?>
+
+<h2>Welcome Student</h2>
+<p>View Your Attendance</p>
+<a href="logout.php">Logout</a>
